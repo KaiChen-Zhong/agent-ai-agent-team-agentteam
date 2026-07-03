@@ -1,0 +1,21 @@
+{
+  "schema_version": "agentteam.model_pricing.v1",
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "notes": "Copy this to configs/model_pricing.local.json and replace example prices with current provider pricing before using it for decisions.",
+  "prices": [
+    {
+      "provider": "example-openai-compatible",
+      "model": "example-model",
+      "input_per_1m_tokens": 0.15,
+      "output_per_1m_tokens": 0.6,
+      "notes": "Example only. Do not use this row as real pricing."
+    },
+    {
+      "provider": "*",
+      "model": "example-flat-rate-model",
+      "total_per_1m_tokens": 0.3,
+      "notes": "Use total_per_1m_tokens only when a provider exposes one blended token price."
+    }
+  ]
+}

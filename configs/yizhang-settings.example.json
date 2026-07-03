@@ -1,0 +1,41 @@
+{
+  "providers": [
+    {
+      "name": "OpenAI Compatible",
+      "provider_type": "openai_compatible",
+      "api_key": "REPLACE_WITH_API_KEY",
+      "base_url": "https://api.openai.com/v1",
+      "models": [
+        "REPLACE_WITH_MODEL_NAME"
+      ]
+    },
+    {
+      "name": "Claude Compatible",
+      "provider_type": "claude",
+      "api_key": "REPLACE_WITH_API_KEY",
+      "base_url": "https://api.anthropic.com",
+      "models": [
+        "REPLACE_WITH_MODEL_NAME"
+      ]
+    },
+    {
+      "name": "Local OpenAI Compatible",
+      "provider_type": "openai_compatible",
+      "api_key": "local-placeholder",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "models": [
+        "REPLACE_WITH_LOCAL_MODEL_NAME"
+      ]
+    },
+    {
+      "name": "Smoke Local",
+      "provider_type": "smoke_local",
+      "api_key": "smoke-local",
+      "base_url": "",
+      "models": [
+        "smoke-local-v1"
+      ]
+    }
+  ],
+  "default_provider": "OpenAI Compatible"
+}
